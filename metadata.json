@@ -1,0 +1,6 @@
+{
+  "name": "Пластилиновая Вечеринка",
+  "description": "Пластилиновый человечек танцует под магнитофон",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
